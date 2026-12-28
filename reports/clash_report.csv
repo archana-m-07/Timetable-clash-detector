@@ -1,0 +1,36 @@
+type,day,time,shared,affected,suggested_slots,status,source,explanation
+Room,Monday,09:00-11:00,R101,CS-A (Data Structures) 09:00-11:00; CS-B (Discrete Math) 09:00-11:00,Monday 07:00-09:00 (room R101); Monday 11:00-14:00 (room R101); Monday 11:00-13:00 (room R101); Monday 12:00-15:00 (room R101),SUGGESTION FOUND,rule,"This is a room clash on Monday for 'R101' at 09:00-11:00.
+  - CS-A / Data Structures (Dr. Smith, room R101) 09:00-11:00
+  - CS-B / Discrete Math (Dr. Adams, room R101) 09:00-11:00
+Recommended fix: move to Monday 07:00-09:00 (room R101, Dr. Adams) — this slot is conflict-free.
+Other verified free slots:
+  - Monday 11:00-14:00 (room R101)
+  - Monday 11:00-13:00 (room R101)"
+Room,Monday,14:00-17:00,R104,CS-A (Databases) 14:00-16:00; CS-B (Operating Systems Lab) 15:00-17:00,Monday 12:00-14:00 (room R104); Monday 11:00-14:00 (room R104); Monday 17:00-19:00 (room R104); Monday 10:00-13:00 (room R104),SUGGESTION FOUND,rule,"This is a room clash on Monday for 'R104' at 14:00-17:00.
+  - CS-A / Databases (Dr. Nair, room R104) 14:00-16:00
+  - CS-B / Operating Systems Lab (Dr. Bose, room R104) 15:00-17:00
+Recommended fix: move to Monday 12:00-14:00 (room R104, Dr. Bose) — this slot is conflict-free.
+Other verified free slots:
+  - Monday 11:00-14:00 (room R104)
+  - Monday 17:00-19:00 (room R104)"
+Room,Thursday,09:00-12:00,R201,CS-A (Machine Learning) 09:00-11:00; CS-B (Big Data) 10:00-12:00,Thursday 07:00-09:00 (room R201); Thursday 12:00-15:00 (room R201); Thursday 12:00-14:00 (room R201); Thursday 13:00-16:00 (room R201),SUGGESTION FOUND,rule,"This is a room clash on Thursday for 'R201' at 09:00-12:00.
+  - CS-A / Machine Learning (Dr. Nair, room R201) 09:00-11:00
+  - CS-B / Big Data (Dr. Rao, room R201) 10:00-12:00
+Recommended fix: move to Thursday 07:00-09:00 (room R201, Dr. Nair) — this slot is conflict-free.
+Other verified free slots:
+  - Thursday 12:00-15:00 (room R201)
+  - Thursday 12:00-14:00 (room R201)"
+Faculty,Monday,11:00-13:00,Dr. Lee,CS-A (Operating Systems) 11:00-13:00; ECE-A (Networks) 11:00-12:30,Monday 09:00-11:00 (room R102); Monday 13:00-16:00 (room R102); Monday 13:00-15:00 (room R102); Monday 08:00-11:00 (room R102),SUGGESTION FOUND,rule,"This is a faculty clash on Monday for 'Dr. Lee' at 11:00-13:00.
+  - CS-A / Operating Systems (Dr. Lee, room R102) 11:00-13:00
+  - ECE-A / Networks (Dr. Lee, room R103) 11:00-12:30
+Recommended fix: move to Monday 09:00-11:00 (room R102, Dr. Lee) — this slot is conflict-free.
+Other verified free slots:
+  - Monday 13:00-16:00 (room R102)
+  - Monday 13:00-15:00 (room R102)"
+Faculty,Tuesday,10:00-13:00,Dr. Smith,CS-A (Software Eng) 10:00-12:00; CS-B (DBMS) 11:00-13:00,Tuesday 08:00-10:00 (room R201); Tuesday 13:00-16:00 (room R201); Tuesday 13:00-15:00 (room R201); Tuesday 14:00-17:00 (room R201),SUGGESTION FOUND,rule,"This is a faculty clash on Tuesday for 'Dr. Smith' at 10:00-13:00.
+  - CS-A / Software Eng (Dr. Smith, room R201) 10:00-12:00
+  - CS-B / DBMS (Dr. Smith, room R202) 11:00-13:00
+Recommended fix: move to Tuesday 08:00-10:00 (room R201, Dr. Smith) — this slot is conflict-free.
+Other verified free slots:
+  - Tuesday 13:00-16:00 (room R201)
+  - Tuesday 13:00-15:00 (room R201)"
